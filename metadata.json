@@ -1,0 +1,6 @@
+{
+  "name": "Sky Dental Clinic",
+  "description": "Premium modern dental website for Sky Dental Clinic in Malakpet, Hyderabad, featuring appointment booking, WhatsApp inquiries, doctor profile, services, and map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
